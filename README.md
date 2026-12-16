@@ -1,10 +1,10 @@
-# Skull-derived antibodies and trigeminal-resident memory T cells cooperate to maintain HSV-1 latency
+# Paper title
 
 ## Repository Overview
 
 This repository contains the bioinformatics analysis code used in the manuscript:
 
-> **Skull-derived antibodies and trigeminal-resident memory T cells cooperate to maintain HSV-1 latency**  
+> ** Paper title **  
 > Yoshiatsu Aomine, Koki Sakurai, Masaya Yamaguchi, Miwa Sasai, Yoshinobu Oyama, Takaaki Ozawa, Fan-Yan Wei, Takatoshi Hikida, Yoshihiro Yoneda, Noah S. Butler, Tomohiro Kurosaki, Bojan Polić, Marc Schmidt-Supprian, Masahiro Oka, Toyomasa Katagiri, Norifumi Iijima*  
 > *(Manuscript submitted / under revision)*
 
