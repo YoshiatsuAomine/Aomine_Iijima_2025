@@ -1,4 +1,3 @@
-# Paper title
 
 ## Repository Overview
 
