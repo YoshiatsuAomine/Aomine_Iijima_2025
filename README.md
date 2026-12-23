@@ -63,9 +63,12 @@ Raw sequencing data generated in this study have been deposited in the DDBJ Sequ
 
 ---
 
-## System Requirements
-* **OS:** Linux — Ubuntu 24.04.4 LTS (Noble Numbat) via WSL2 on Windows (`6.6.87.2-microsoft-standard-WSL2`)
-* **Note:** Shell scripts (`.sh`) for raw data processing and the Conda environment (`scRNA-seq_full_env.yml`) were exported and tested on Ubuntu 24.04.4 LTS (WSL2). Users on native Linux should generally be able to run them directly, while users on macOS or Windows may need to use WSL2, Docker, or Singularity.
+## Computational Environment
+
+* **OS:** Ubuntu 24.04.4 LTS (Noble Numbat) via WSL2 on Windows (`6.6.87.2-microsoft-standard-WSL2`)
+* **Python:** Managed via Conda (`scRNA-seq_full_env.yml`)
+* **R:** See `R_sessionInfo.txt` for R version and loaded package versions
+
 
 
 
