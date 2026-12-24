@@ -36,6 +36,8 @@ Raw sequencing data generated in this study have been deposited in the DDBJ Sequ
   R script for converting human scRNA-seq Seurat objects into `.h5ad` format for downstream analysis in Python.
 * `human_scRNAseq_analysis.ipynb`  
   Jupyter notebook for downstream analysis and visualization of human scRNA-seq datasets.
+* `run_cellranger.sh`
+  Shell script running `cellranger multi` (`cellranger 10.1.0`, `GRCm39`) for paired GEX and TCR libraries.
 * `scRNAseq_scTCRseq_preanalysis.ipynb`  
   Jupyter notebook for quality control, filtering, normalization, and preprocessing of mouse scRNA-seq and scTCR-seq datasets.
 * `scRNAseq_scTCRseq_analysis1.ipynb`  
